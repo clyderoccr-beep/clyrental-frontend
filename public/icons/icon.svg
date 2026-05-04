@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ClyRental">
+  <rect width="512" height="512" rx="96" fill="#db2f23"/>
+  <path fill="#ffffff" d="M123 316c0-20 12-38 30-46l25-71c7-20 26-33 47-33h62c21 0 40 13 47 33l25 71c18 8 30 26 30 46v47c0 10-8 18-18 18h-26c-10 0-18-8-18-18v-12H185v12c0 10-8 18-18 18h-26c-10 0-18-8-18-18v-47Zm77-53h112l-16-45c-2-6-8-10-15-10h-50c-7 0-13 4-15 10l-16 45Zm-15 49a27 27 0 1 0 0 54 27 27 0 0 0 0-54Zm142 0a27 27 0 1 0 0 54 27 27 0 0 0 0-54Z"/>
+  <path fill="#ffffff" d="M132 128h43v65h-43v-65Zm66 0h182v43H198v-43Z" opacity=".92"/>
+</svg>

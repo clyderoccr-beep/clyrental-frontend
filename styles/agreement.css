@@ -1,0 +1,4 @@
+.agreementViewer{margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fbfdfb;max-height:420px;overflow:auto}.agreementViewer pre{white-space:pre-wrap;margin:0;padding:14px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:var(--ink)}.agreementViewer.compact{max-height:360px}.policyBox ul{margin:10px 0 0;padding-left:20px}.policyBox li{margin:6px 0;line-height:1.4}
+
+.agreementWarning{display:flex;align-items:flex-start;gap:12px;background:#111;color:#fff;border-radius:8px;padding:16px;margin:14px 0;border:2px solid var(--accent2)}
+.agreementWarning svg{color:#ffb4ab;flex:0 0 auto}.agreementWarning strong{display:block;font-size:18px;text-transform:uppercase;margin-bottom:4px}.agreementWarning span{display:block;color:#fff;font-weight:950;line-height:1.4}.agreementWarning small{display:block;color:#ffe7e4;font-weight:900;margin-top:8px;line-height:1.4}

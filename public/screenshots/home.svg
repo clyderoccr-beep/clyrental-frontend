@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960">
+  <rect width="540" height="960" fill="#f7f8f6"/>
+  <rect width="540" height="72" fill="#ffffff"/>
+  <text x="28" y="45" fill="#17201c" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">ClyRental</text>
+  <rect x="28" y="112" width="484" height="300" rx="8" fill="#db2f23"/>
+  <text x="52" y="188" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Book vehicle</text>
+  <text x="52" y="250" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700">ClyRental</text>
+  <rect x="28" y="452" width="484" height="196" rx="8" fill="#ffffff" stroke="#dce5df"/>
+  <rect x="52" y="476" width="180" height="112" rx="8" fill="#17201c"/>
+  <text x="252" y="518" fill="#17201c" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">2016 Ford Explorer</text>
+  <text x="252" y="558" fill="#63706a" font-family="Arial, Helvetica, sans-serif" font-size="20">$70/day</text>
+  <rect x="252" y="584" width="132" height="42" rx="8" fill="#db2f23"/>
+  <text x="280" y="612" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">View Details</text>
+</svg>

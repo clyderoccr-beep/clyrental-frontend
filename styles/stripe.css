@@ -1,0 +1,11 @@
+.stripeCardElement {
+  width: 100%;
+  min-width: 0;
+  min-height: 47px;
+  border: 1px solid var(--line);
+  background: #fbfdfb;
+  border-radius: 8px;
+  padding: 13px;
+  color: var(--ink);
+  font-weight: 700;
+}
